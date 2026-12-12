@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-groq
+fastembed
+langgraph
+faiss-cpu
+pydantic
+python-dotenv
+beautifulsoup4
+requests
+streamlit
+wikipedia
+pypdf
